@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 260" preserveAspectRatio="none">
+    <defs>
+        <g id="flower">
+            <path d="M0 0Q20 65 8 160" fill="none" stroke="#598957" stroke-width="5"/>
+            <path d="M12 82Q-30 80 -42 37Q3 42 12 82M13 110Q17 61 66 64Q54 103 13 110" fill="#62995e"/>
+            <g fill="currentColor">
+                <ellipse id="petal" cy="-19" rx="10" ry="17"/>
+                <use href="#petal" transform="rotate(45)"/>
+                <use href="#petal" transform="rotate(90)"/>
+                <use href="#petal" transform="rotate(135)"/>
+                <use href="#petal" transform="rotate(180)"/>
+                <use href="#petal" transform="rotate(225)"/>
+                <use href="#petal" transform="rotate(270)"/>
+                <use href="#petal" transform="rotate(315)"/>
+            </g>
+            <circle r="13" fill="#ffbd32"/>
+            <circle cx="-3" cy="-3" r="6" fill="#ffda63"/>
+        </g>
+        <g id="edge">
+            <use href="#flower" transform="translate(59 93) rotate(-12) scale(1.35)" color="#fffdf3"/>
+            <use href="#flower" transform="translate(169 164) rotate(16) scale(.85)" color="#ff9770"/>
+            <use href="#flower" transform="translate(254 207) scale(.52)" color="white"/>
+            <use href="#flower" transform="translate(20 194) scale(.69)" color="#ff9770"/>
+        </g>
+    </defs>
+    <path fill="#dbe9ae" d="M0 60Q155 98 323 210T866 217Q1250 202 1440 45V260H0Z"/>
+    <path fill="#a9cf88" d="M0 148C290 145 438 324 827 224S1144 258 1440 100V260H0Z"/>
+    <use href="#edge"/>
+    <use href="#edge" transform="translate(1440 0) scale(-1 1)"/>
+    <path fill="#80b279" d="M0 213Q228 282 554 244T1045 252Q1224 266 1440 203V260H0Z"/>
+</svg>

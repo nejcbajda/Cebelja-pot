@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <rect width="64" height="64" rx="16" fill="#fff5ce"/>
+    <g transform="translate(30 38) rotate(-17) scale(3.35)">
+        <g id="beeShape" stroke="#282d23" stroke-width="1" stroke-linecap="round">
+            <path d="M-5 -1L-8 0L-5 1" fill="#282d23"/>
+            <ellipse rx="6" ry="4.25" fill="#ffc632"/>
+            <path d="M-3 -3.7Q-5 0 -3 3.7M.6 -4Q-1 0 .6 4" fill="none" stroke-width="1.8"/>
+            <circle cx="4.3" r="3.3" fill="#282d23"/>
+            <circle cx="5" cy="-1" r=".7" fill="white" stroke="none"/>
+            <path d="M5 -2Q5 -5 7 -5M6 -2Q8 -4 9 -3" fill="none" stroke-width=".65"/>
+            <g id="wing" fill="#cdf2ed" stroke-width=".7">
+                <path d="M1 -2C-9 -2 -8 -10 -4 -8Q-1 -7 1 -2Z"/>
+                <path d="M1 -2C-4 -11 4 -11 4 -7Q4 -4 1 -2Z"/>
+            </g>
+        </g>
+    </g>
+</svg>
